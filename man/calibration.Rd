@@ -198,13 +198,13 @@ Part A}. Elsevier Science Inc.
 \seealso{
 \code{\link[investr]{invest}()} for alternative inverse prediction methods;
 
-Other calibration: 
+Other calibration:
 \code{\link{din32645}},
 \code{\link{icp}},
-\code{\link{matrix_effect}()},
+\code{\link[=matrix_effect]{matrix_effect()}},
 \code{\link{neitzel2003}},
 \code{\link{phenolics}},
-\code{\link{weight_select}()}
+\code{\link[=weight_select]{weight_select()}}
 }
 \author{
 Zacharias Steinmetz

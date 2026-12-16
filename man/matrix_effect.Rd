@@ -47,13 +47,13 @@ matrix_effect(din, matrix)
 
 }
 \seealso{
-Other calibration: 
-\code{\link{calibration}()},
+Other calibration:
+\code{\link[=calibration]{calibration()}},
 \code{\link{din32645}},
 \code{\link{icp}},
 \code{\link{neitzel2003}},
 \code{\link{phenolics}},
-\code{\link{weight_select}()}
+\code{\link[=weight_select]{weight_select()}}
 }
 \author{
 Julius Albert, Zacharias Steinmetz

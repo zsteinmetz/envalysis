@@ -21,13 +21,13 @@ ist nicht gleich Bestimmungsgrenze. \emph{CLB Chemie in Labor und
 Biotechnik}, \bold{54}(7), 242-246
 }
 \seealso{
-Other calibration: 
-\code{\link{calibration}()},
+Other calibration:
+\code{\link[=calibration]{calibration()}},
 \code{\link{din32645}},
 \code{\link{icp}},
-\code{\link{matrix_effect}()},
+\code{\link[=matrix_effect]{matrix_effect()}},
 \code{\link{phenolics}},
-\code{\link{weight_select}()}
+\code{\link[=weight_select]{weight_select()}}
 }
 \author{
 Volkmar Neitzel

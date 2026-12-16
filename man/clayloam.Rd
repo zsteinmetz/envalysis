@@ -24,8 +24,8 @@ of Soils}. Technical standard. ASTM International, West Conshohocken, PA.
 Available from \url{https://www.astm.org/standards/d422}.
 }
 \seealso{
-Other texture: 
-\code{\link{texture}()}
+Other texture:
+\code{\link[=texture]{texture()}}
 }
 \author{
 ASTM International

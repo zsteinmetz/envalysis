@@ -113,7 +113,7 @@ of Soils}. Technical standard. ASTM International, West Conshohocken, PA.
 Available from \url{https://www.astm.org/standards/d422}.
 }
 \seealso{
-Other texture: 
+Other texture:
 \code{\link{clayloam}}
 }
 \author{

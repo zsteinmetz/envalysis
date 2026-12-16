@@ -63,11 +63,11 @@ bioanalytical methods. \emph{Journal of Chromatography B}, \bold{774}(2),
 215-222. \doi{10.1016/S1570-0232(02)00244-1}.
 }
 \seealso{
-Other calibration: 
-\code{\link{calibration}()},
+Other calibration:
+\code{\link[=calibration]{calibration()}},
 \code{\link{din32645}},
 \code{\link{icp}},
-\code{\link{matrix_effect}()},
+\code{\link[=matrix_effect]{matrix_effect()}},
 \code{\link{neitzel2003}},
 \code{\link{phenolics}}
 }

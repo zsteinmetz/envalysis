@@ -21,13 +21,13 @@ Sample data of the calibration of silver ions in four-fold replication using
 inductively coupled plasma atomic emission spectroscopy (ICP-AES).
 }
 \seealso{
-Other calibration: 
-\code{\link{calibration}()},
+Other calibration:
+\code{\link[=calibration]{calibration()}},
 \code{\link{din32645}},
-\code{\link{matrix_effect}()},
+\code{\link[=matrix_effect]{matrix_effect()}},
 \code{\link{neitzel2003}},
 \code{\link{phenolics}},
-\code{\link{weight_select}()}
+\code{\link[=weight_select]{weight_select()}}
 }
 \author{
 Zacharias Steinmetz
