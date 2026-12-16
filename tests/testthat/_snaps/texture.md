@@ -14,7 +14,7 @@
            0.00618           0.374
            0.00361           0.334
     
-    Fitted with Log-logistic (log(ED50) as parameter) with upper limit at 1 (LL2.3u)
+    Fitted with Log-logistic (ED50 as parameter) with upper limit at 1 (LL.3u)
     
     Soil texture classes (DIN 4022):
                  Clay   Silt   Sand

@@ -30,7 +30,7 @@ test_that("texture() handles input errors correctly", {
     expect_warning()
   
   texture(reading ~ blank + time + temperature, data = clayloam,
-          model = "LL2.3u") |> 
+          model = "LL.3u") |> 
     expect_silent()
 })
 
@@ -43,7 +43,7 @@ test_that("texture() produces correct output", {
   expect_equal(form$din, vec$din)
   expect_equal(form$usda, vec$usda)
   
-  expect_equal(form$model$fct$name, "LL2.3u")
+  expect_equal(form$model$fct$name, "LL.3u")
   
   din <- form$din[1,]
   sum(din) |> expect_equal(1, ignore_attr = T)
