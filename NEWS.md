@@ -1,3 +1,12 @@
+# envalysis 0.7.1
+
+## Bug Fixes
+
+- Fixed revdep with 'drc'
+- Fixed outdated tests
+- Updated outdated GitHub Actions
+
+
 # envalysis 0.7.0
 
 ## New Features

@@ -1,8 +1,8 @@
 Package: envalysis
 Type: Package
 Title: Miscellaneous Functions for Environmental Analyses
-Version: 0.7.0
-Date: 2024-03-20
+Version: 0.7.1
+Date: 2026-12-16
 Authors@R: c(person("Zacharias", "Steinmetz", role = c("aut", "cre"),
       email = "z.steinmetz@rptu.de",
       comment = c(ORCID = "0000-0001-6675-5033")),

@@ -1,6 +1,6 @@
 ## Test environments
 
-* manjaro linux 6.6.19-1 (local), R-4.3.3
+* fedora linux 45 (local), R-4.6.2
 * macos latest (via GitHub Actions), R-release
 * ubuntu latest (via GitHub Actions), R-devel
 * ubuntu latest (via GitHub Actions), R-release
