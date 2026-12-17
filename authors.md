@@ -17,13 +17,13 @@ Source:
 [`DESCRIPTION`](https://github.com/zsteinmetz/envalysis/blob/main/DESCRIPTION)
 
 Steinmetz Z (2026). *envalysis: Miscellaneous Functions for
-Environmental Analyses*. R package version 0.7.0,
+Environmental Analyses*. R package version 0.7.1,
 <https://github.com/zsteinmetz/envalysis>.
 
     @Manual{,
       title = {envalysis: Miscellaneous Functions for Environmental Analyses},
       author = {Zacharias Steinmetz},
       year = {2026},
-      note = {R package version 0.7.0},
+      note = {R package version 0.7.1},
       url = {https://github.com/zsteinmetz/envalysis},
     }
